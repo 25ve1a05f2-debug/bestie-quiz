@@ -1,0 +1,177 @@
+
+/* MAIN PAGE DESIGN */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+
+    background: #fff0f5;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+
+/* HEADINGS */
+
+h1 {
+    color: #d6336c;
+    font-size: 32px;
+    margin-top: 30px;
+}
+
+h2 {
+    color: #c2255c;
+    font-size: 23px;
+}
+
+p {
+    color: #8f4562;
+    font-size: 19px;
+}
+
+
+/* PAGE CARDS */
+
+#homePage,
+#quizPage,
+#questionsPage {
+    width: 100%;
+    max-width: 550px;
+    margin: 60px auto;
+    padding: 25px;
+
+    background: white;
+    border-radius: 25px;
+
+    box-shadow: 0 5px 20px rgba(200, 70, 120, 0.15);
+
+    overflow: hidden;
+}
+
+
+/* NAME INPUT */
+
+input {
+    padding: 14px;
+    width: 80%;
+
+    border: 2px solid pink;
+    border-radius: 12px;
+
+    font-size: 17px;
+    outline: none;
+}
+
+
+/* ALL BUTTONS */
+
+button {
+    background: #e75480;
+    color: white;
+
+    border: none;
+    padding: 14px 25px;
+
+    border-radius: 15px;
+
+    font-size: 17px;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #c2255c;
+}
+
+
+/* QUESTION OPTIONS */
+
+#options {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    width: 100%;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+
+/* OPTION BUTTONS */
+
+.option {
+    width: 100%;
+    max-width: 300px;
+
+    box-sizing: border-box;
+    padding: 12px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    font-size: 17px;
+    border-radius: 15px;
+
+    overflow: hidden;
+}
+
+
+/* QUESTION 1 PHOTOS */
+
+.option-photo {
+    display: block;
+
+    width: 100%;
+    max-width: 160px;
+
+    height: 110px;
+
+    object-fit: cover;
+
+    border-radius: 10px;
+}
+
+
+/* MOBILE SCREEN DESIGN */
+
+@media (max-width: 600px) {
+
+    h1 {
+        font-size: 26px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    p {
+        font-size: 17px;
+    }
+
+    #homePage,
+    #quizPage,
+    #questionsPage {
+        margin: 30px auto;
+        padding: 18px;
+    }
+
+    .option {
+        max-width: 280px;
+    }
+
+    .option-photo {
+        max-width: 145px;
+        height: 100px;
+    }
+
+}
